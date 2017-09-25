@@ -5,7 +5,7 @@ Setup
 
 Unter Windows lädst du dir Git hier herunter und befolgst die Anweisungen. Unter macOS oder Linux musst du nichts tun.
 
-Nun führst du folgendes aus: git clone https://github.com/ppati000/PSE. Danach hast du in deinem aktuellen Directory den neuen Ordner PSE. Fertig!
+Nun führst du folgendes aus: git clone https://github.com/Krheate/FlightGame.git. Danach hast du in deinem aktuellen Directory den neuen Ordner PSE. Fertig!
 # Commit messages
 
 Wir müssen uns noch einigen in welcher Sprache wir die Commit-messages schreiben. Bitte konventionell im Präsens ("Füge Kann-Kriterien hinzu" und nicht "Kann-Kriterien hinzugefügt"). Außerdem natürlich auf aussagekräftige Messages achten. (etwas wie "awsdadwadsaw" unbedingt vermeiden :))
